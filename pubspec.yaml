@@ -1,0 +1,17 @@
+name: heron_and_pond_3D
+description: A quiet 3D pond scene with a heron.
+version: 1.0.0
+
+environment:
+  sdk: '>=3.0.0 <4.0.0'
+
+dependencies:
+  flutter:
+    sdk: flutter
+  model_viewer_plus: ^1.8.0
+
+flutter:
+  uses-material-design: true
+  assets:
+    - assets/models/
+    - assets/images/
